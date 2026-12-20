@@ -2,12 +2,7 @@
 extends EditorScenePostImport
 
 var hip_path = "Armature/Skeleton3D:mixamorig_Hips"
-var CoM_bones = ["Armature/Skeleton3D:mixamorig_Hips",
-"Armature/Skeleton3D:mixamorig_Spine",
-"Armature/Skeleton3D:mixamorig_Spine1",
-"Armature/Skeleton3D:mixamorig_Spine2",
-"Armature/Skeleton3D:mixamorig_Neck",
-"Armature/Skeleton3D:mixamorig_Head"]
+
 
 func _post_import(scene: Node) -> Object:
 	var skeleton: Skeleton3D = scene.find_child("*Skeleton3D", true, false)
